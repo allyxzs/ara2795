@@ -1,0 +1,19 @@
+# ARA 2795 — Tracker · Frogs & Toads
+# Dependencies (none required at runtime; tests use plain Node)
+node_modules/
+
+# Local data and exports
+*.local.json
+exports/
+data/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+tmp/
+.cache/
